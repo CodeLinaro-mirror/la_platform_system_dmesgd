@@ -39,6 +39,7 @@ cc_binary {
         "dmesgd.cpp",
         "dmesg_parser.cpp",
     ],
+    sdclang: false,
     defaults: ["dmesgd_defaults"],
     shared_libs: [
         "libbase",
